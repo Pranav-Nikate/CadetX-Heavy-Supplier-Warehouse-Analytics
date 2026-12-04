@@ -1,0 +1,50 @@
+# CadetX – Heavy Supplier, Inventory & Warehouse Analytics
+
+## Week 2: Data Integration, Reconciliation and Business KPI Analysis
+
+### Project Overview
+This project focuses on analysing supplier, purchase, sales, inventory, warehouse, and payment data to understand business performance and identify potential data-quality issues.
+
+### Objectives
+- Validate primary and foreign key relationships.
+- Integrate customer and sales datasets.
+- Integrate supplier and purchase datasets.
+- Analyse invoice and payment records.
+- Reconcile inventory with stock ledger balances.
+- Calculate important business performance indicators.
+
+### Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+
+### Key Analysis
+1. Dataset inspection and validation.
+2. Customer sales integration.
+3. Supplier purchase integration.
+4. Invoice and payment reconciliation.
+5. Inventory and stock ledger reconciliation.
+6. Sales and purchase KPI analysis.
+7. Supplier, branch and sales channel performance.
+
+### Key Findings
+- 20,000 sales orders and 24,000 purchase orders were analysed.
+- 90.16% of sales orders were recorded as delivered.
+- 90.12% of purchase orders were recorded as received.
+- Supplier SUP0005 recorded the highest purchase value.
+- Branch CHN001 recorded the highest sales value.
+- Field Sales recorded the highest sales value among the four sales channels.
+- All 180 inventory records matched the latest stock ledger balances.
+- All 180 inventory records showed current stock above the recorded maximum stock level, requiring further investigation.
+
+### Payment Reconciliation
+- 15,842 uniquely identifiable invoice references were reconciled.
+- 12,264 were classified as fully paid.
+- 3,578 were classified as underpaid.
+- 194 ambiguous invoice references were excluded.
+- A ₹1 tolerance was applied for small rounding differences.
+
+### Repository Structure
+- `CadetX_Week1_Data_Analysis.ipynb` – Week 1 analysis
+- `CadetX_Week2_Data_Analysis.ipynb` – Week 2 analysis
