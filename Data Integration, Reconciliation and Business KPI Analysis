@@ -1,0 +1,57 @@
+# Week 2 – Data Integration, Reconciliation and Business KPI Analysis
+
+## 1. Objective
+The objective of Week 2 was to validate relationships between datasets, integrate customer and supplier data, analyse invoice payments, reconcile inventory records, and calculate important business KPIs.
+
+## 2. Key Findings
+
+### Sales Performance
+- Total sales orders: 20,000
+- Total sales value before GST: ₹25,447.39 crore
+- Total sales value including GST: ₹32,424.75 crore
+- Average order value: ₹16.21 lakh
+
+### Purchase Performance
+- Total purchase orders: 24,000
+- Total purchase value before GST: ₹34,662.20 crore
+- Total purchase value including GST: ₹44,168.63 crore
+- Average purchase order value: ₹1.84 crore
+
+### Purchase Order Status
+- Received orders: 21,630 (90.12%)
+- Cancelled orders: 2,370 (9.88%)
+
+### Supplier Performance
+- SUP0005 recorded the highest purchase value.
+- SUP0002 recorded the lowest purchase value.
+
+### Branch Sales Performance
+- CHN001 recorded the highest sales value.
+- HYD001 recorded the lowest sales value.
+
+### Sales Order Status
+- Delivered orders: 18,033 (90.16%)
+- Cancelled orders: 1,967 (9.84%)
+
+### Sales Channel Performance
+- Field Sales recorded the highest sales value.
+- Online recorded the lowest sales value.
+- Field Sales also had the highest average order value.
+
+### Invoice and Payment Reconciliation
+- 15,842 uniquely identifiable invoice references were reconciled.
+- 12,264 were classified as fully paid.
+- 3,578 were classified as underpaid.
+- 194 ambiguous invoice references were excluded from reconciliation.
+- A ₹1 tolerance was used to handle small rounding differences.
+
+### Inventory and Stock Reconciliation
+- 180 inventory records were matched with the latest stock ledger records.
+- All 180 records showed matching stock balances.
+- All 180 records had current stock above the recorded maximum stock level.
+- Total stock above maximum levels was 19,245,350 units.
+
+## 3. Conclusion
+Week 2 analysis helped examine sales, purchases, supplier performance, branch performance,
+payment reconciliation, and inventory consistency. The analysis also identified potential 
+inventory data-quality issues that require further investigation.
